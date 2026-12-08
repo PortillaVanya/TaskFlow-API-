@@ -1,0 +1,21 @@
+{
+  "name": "taskflow-devops-lab",
+  "version": "1.0.0",
+  "description": "Laboratorio practico de Ingenieria de Lanzamiento, Seguridad (DevSecOps), Despliegue Blue-Green, Swagger y CI/CD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/app.test.js",
+    "security:audit": "npm audit --audit-level=moderate",
+    "security:secrets": "node scripts/secret-scan.js",
+    "deploy:blue": "node scripts/switch-deploy.js blue",
+    "deploy:green": "node scripts/switch-deploy.js green"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
